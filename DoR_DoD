@@ -1,0 +1,14 @@
+
+# Definition of Ready (DoR) and Definition of Done (DoD)
+
+## Definition of Ready (DoR)
+
+1. User Story should be clear and understandable.
+2. Acceptance Criteria should be defined.
+3. Required resources and dependencies should be identified.
+
+## Definition of Done (DoD)
+
+1. The feature should be developed successfully.
+2. The feature should be tested without major errors.
+3. The completed work should be committed to GitHub.
