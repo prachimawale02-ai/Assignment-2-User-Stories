@@ -1,55 +1,41 @@
 
+# Sample Exercise: Online Library Management System
 
-# Assignment 2 - User Stories
+## Step 1: Identify Stakeholders
 
-## Project Name: Library Management System
+1. Student - Search and issue books.
+2. Librarian - Add and manage books.
+3. Admin - Manage users and system.
 
-## Step 2: Identify Stakeholders
+## Step 2: Create User Stories
 
-| Stakeholder | Role |
-|-------------|------|
-| Student | Search and issue books |
-| Librarian | Add and manage books |
-| Admin | Manage users and records |
-| Principal | View library reports |
+1. As a Student, I want to search books, so that I can find books easily.
 
+2. As a Student, I want to issue books, so that I can borrow books.
 
-## Step 3: Write 6 User Stories
+3. As a Student, I want to view my issued books, so that I can track borrowed books.
 
-1. As a Student, I want to search books, so that I can find study material easily.
+4. As a Librarian, I want to add new books, so that students can access them.
 
-2. As a Student, I want to issue a book, so that I can borrow it.
+5. As a Librarian, I want to update book details, so that information remains accurate.
 
-3. As a Librarian, I want to add books, so that students can access them.
+6. As an Admin, I want to manage users, so that system access is controlled.
+## Step 3: Acceptance Criteria (Given-When-Then)
 
-4. As a Librarian, I want to update book status, so that availability is accurate.
+### Story 1: Search Books
 
-5. As an Admin, I want to manage users, so that access is controlled.
+- Given the student is logged in.
+- When the student searches by book title.
+- Then the system should display matching books.
 
-6. As an Admin, I want reports, so that usage can be monitored.
+### Story 2: Issue Book
 
+- Given the student is logged in and the book is available.
+- When the student clicks on Issue Book.
+- Then the system should issue the book to the student.
 
+### Story 3: Add Books
 
-## Step 5: Definition of Ready (DoR)
-
-| Criteria | Yes/No |
-|----------|--------|
-| User Story is clear | Yes |
-| Acceptance Criteria defined | Yes |
-| Dependencies identified | Yes |
-| Stakeholder approval | Yes |
-| Design available | No |
-| Effort estimated | Yes |
-
-
-## Step 5: Definition of Done (DoD)
-
-| Criteria | Yes/No |
-|----------|--------|
-| Feature is developed | Yes |
-| Code is tested | Yes |
-| No major errors | Yes |
-| Acceptance Criteria satisfied | Yes |
-| Documentation completed | Yes |
-| Code committed to GitHub | Yes |
-
+- Given the librarian is logged in.
+- When the librarian adds a new book with valid details.
+- Then the system should save the new book details.
