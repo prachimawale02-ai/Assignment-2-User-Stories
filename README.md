@@ -27,3 +27,29 @@
 5. As an Admin, I want to manage users, so that access is controlled.
 
 6. As an Admin, I want reports, so that usage can be monitored.
+
+
+
+## Step 5: Definition of Ready (DoR)
+
+| Criteria | Yes/No |
+|----------|--------|
+| User Story is clear | Yes |
+| Acceptance Criteria defined | Yes |
+| Dependencies identified | Yes |
+| Stakeholder approval | Yes |
+| Design available | No |
+| Effort estimated | Yes |
+
+
+## Step 5: Definition of Done (DoD)
+
+| Criteria | Yes/No |
+|----------|--------|
+| Feature is developed | Yes |
+| Code is tested | Yes |
+| No major errors | Yes |
+| Acceptance Criteria satisfied | Yes |
+| Documentation completed | Yes |
+| Code committed to GitHub | Yes |
+
